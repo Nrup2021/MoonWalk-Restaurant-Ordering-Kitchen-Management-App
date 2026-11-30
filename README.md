@@ -127,4 +127,4 @@ Sign in using the demo login and choose **Customer** or **Kitchen Dashboard**. P
 
 ---
 
-Copyright © 2026 **[Nrup Parikh]**. All rights reserved. No part of this document may be copied, reproduced, or redistributed without prior written permission from the copyright holder.
+Copyright © 2026 **Nrup Parikh**. All rights reserved. No part of this document may be copied, reproduced, or redistributed without prior written permission from the copyright holder.
