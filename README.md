@@ -82,7 +82,7 @@ Flutter manages the mobile UI, navigation, and client-side state. The backend ow
 
 ## 🎥 Project Demo
 
-[![Watch the Demo](https://img.youtube.com/vi/-sJdQNds-dU/hqdefault.jpg)](https://youtu.be/-sJdQNds-dU)
+[![Project Demo](https://img.youtube.com/vi/-sJdQNds-dU/maxresdefault.jpg)](https://youtu.be/-sJdQNds-dU)
 
 **Click the thumbnail above to watch the complete demonstration.**
 
