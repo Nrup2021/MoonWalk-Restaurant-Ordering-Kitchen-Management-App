@@ -78,6 +78,15 @@ Flutter manages the mobile UI, navigation, and client-side state. The backend ow
 | HSQLDB | Lightweight relational storage for the demo backend |
 | Flutter Test, Mocktail | Automated application and UI testing |
 
+
+
+## 🎥 Project Demo
+
+[![Watch the Demo](https://img.youtube.com/vi/-sJdQNds-dU/hqdefault.jpg)](https://youtu.be/-sJdQNds-dU)
+
+**Click the thumbnail above to watch the complete demonstration.**
+
+
 ## Run locally
 
 Requirements: Flutter/Dart, a JDK supported by the Gradle project, and Bash.
